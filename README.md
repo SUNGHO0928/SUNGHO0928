@@ -13,9 +13,9 @@
 | 프로젝트 | 내용 | 주요 기술 |
 |---|---|---|
 | [IT 장애 처리 프로세스 마이닝](https://github.com/SUNGHO0928/process-mining-servicenow) | 장애 24,916건의 처리 경로를 복원해 처리기한 초과가 갈라지는 지점 추적. 알고리즘 3종 직접 구현, pm4py로 검증 | Python, pandas, Process Mining |
-| [재무 건전성·가치평가 기업 진단 (캡스톤)](https://github.com/SUNGHO0928/capstone-financial-health-valuation) | DART 151만 행 표준화, 재무 건전성 군집과 이상탐지, 군집 내 상대 가치평가로 가치 함정 식별 | XGBoost, SHAP, Streamlit |
-| [실손보험 해약 의향 요인 분석](https://github.com/SUNGHO0928/insurance-churn-analysis) | 6,178명 대상 세 가설 검정, Firth 회귀와 민감도 분석, 고위험 고객 집단 도출 | statsmodels, scikit-learn |
-| [서울 생활인구 상권 분석](https://github.com/SUNGHO0928/seoul-living-population-commerce) | 1,115만 행 MySQL 적재와 SQL 분석, pandas와 PySpark 성능 비교 | MySQL, PySpark |
+| [재무 건전성·가치평가 기업 진단 (캡스톤)](https://github.com/SUNGHO0928/capstone-financial-health-valuation) | 팀 4명, 가치평가 담당. DART 151만 행 정제부터 군집, 이상탐지, 가치평가까지 전 과정을 한 저장소에. 가치 등급 분류 정확도 0.87, 9칸 매트릭스로 가치 함정 63개 식별 | XGBoost, SHAP, Streamlit |
+| [실손보험 해약 의향 요인 분석](https://github.com/SUNGHO0928/insurance-churn-analysis) | 팀 4명, 요인 분석 담당. 6,178명 대상 세 가설 검정, Firth 회귀와 민감도 분석, 해약 이유별 유형과 관리 1순위 집단 도출 | statsmodels, scikit-learn |
+| [서울 생활인구 상권 분석](https://github.com/SUNGHO0928/seoul-living-population-commerce) | 팀 4명, 코드 검증·재현과 발표 담당. 1,115만 행 MySQL 적재와 SQL 분석, 랜덤포레스트 매출 회귀(R² 0.65), pandas와 PySpark 성능 비교 | MySQL, PySpark |
 | [비트코인 멀티 알파 백테스트](https://github.com/SUNGHO0928/btc-longshort-backtest) | 알파 7개 결합 롱숏 전략의 연도별 Walk-forward 검증 | LightGBM, Backtesting |
 | [필체 노트](https://github.com/SUNGHO0928/handwriting-note) | 적은 손글씨 데이터로 한글 필체를 배우는 생성 모델과 노트앱 | PyTorch, PWA |
 | [지역난방 열수요 예측](https://github.com/SUNGHO0928/kma-heat-demand-forecast) | 기상청 날씨 빅데이터 콘테스트, 19개 지사 열수요 예측 | LightGBM |
