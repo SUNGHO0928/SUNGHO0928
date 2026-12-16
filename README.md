@@ -1,0 +1,30 @@
+## 문성호 | Data Analyst
+
+연세대학교 미래캠퍼스 데이터사이언스학부 (2027년 2월 졸업 예정) · ADsP
+
+데이터로 문제를 정의하고, 결과가 우연이나 정보 누수에서 나온 것은 아닌지 검증한 뒤, 실행할 수 있는 제안으로 정리하는 분석을 지향합니다.
+
+- Email: ddingho00@gmail.com
+
+<br>
+
+### Projects
+
+| 프로젝트 | 내용 | 주요 기술 |
+|---|---|---|
+| [IT 장애 처리 프로세스 마이닝](https://github.com/SUNGHO0928/process-mining-servicenow) | 장애 24,916건의 처리 경로를 복원해 처리기한 초과가 갈라지는 지점 추적. 알고리즘 3종 직접 구현, pm4py로 검증 | Python, pandas, Process Mining |
+| [재무 건전성·가치평가 기업 진단 (캡스톤)](https://github.com/SUNGHO0928/capstone-financial-health-valuation) | DART 151만 행 표준화, 재무 건전성 군집과 이상탐지, 군집 내 상대 가치평가로 가치 함정 식별 | XGBoost, SHAP, Streamlit |
+| [실손보험 해약 의향 요인 분석](https://github.com/SUNGHO0928/insurance-churn-analysis) | 6,178명 대상 세 가설 검정, Firth 회귀와 민감도 분석, 고위험 고객 집단 도출 | statsmodels, scikit-learn |
+| [서울 생활인구 상권 분석](https://github.com/SUNGHO0928/seoul-living-population-commerce) | 1,115만 행 MySQL 적재와 SQL 분석, pandas와 PySpark 성능 비교 | MySQL, PySpark |
+| [비트코인 멀티 알파 백테스트](https://github.com/SUNGHO0928/btc-longshort-backtest) | 알파 7개 결합 롱숏 전략의 연도별 Walk-forward 검증 | LightGBM, Backtesting |
+| [필체 노트](https://github.com/SUNGHO0928/handwriting-note) | 적은 손글씨 데이터로 한글 필체를 배우는 생성 모델과 노트앱 | PyTorch, PWA |
+| [지역난방 열수요 예측](https://github.com/SUNGHO0928/kma-heat-demand-forecast) | 기상청 날씨 빅데이터 콘테스트, 19개 지사 열수요 예측 | LightGBM |
+| [라이프로그 센서 전처리](https://github.com/SUNGHO0928/dacon-lifelog-sleep-eda) | Dacon 해커톤, 12종 센서의 하루 단위 요약 파이프라인 | pandas |
+
+<br>
+
+### Skills
+- 분석: Python, pandas, NumPy, SciPy, statsmodels, scikit-learn, LightGBM, XGBoost, SHAP
+- 데이터베이스·대용량: SQL, MySQL, PySpark
+- 시각화·서비스: Matplotlib, seaborn, Streamlit, GitHub Actions
+- 딥러닝: PyTorch
