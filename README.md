@@ -18,7 +18,6 @@
 | [서울 생활인구 상권 분석](https://github.com/SUNGHO0928/seoul-living-population-commerce) | 팀 4명, 코드 검증·재현과 발표 담당. 1,115만 행 MySQL 적재와 SQL 분석, 랜덤포레스트 매출 회귀(R² 0.65), pandas와 PySpark 성능 비교 | MySQL, PySpark |
 | [비트코인 멀티 알파 백테스트](https://github.com/SUNGHO0928/btc-longshort-backtest) | 알파 7개 결합 롱숏 전략의 연도별 Walk-forward 검증 | LightGBM, Backtesting |
 | [트랜스포머 직접 구현](https://github.com/SUNGHO0928/transformer-from-scratch-nlp) | 위치 인코딩·어텐션부터 직접 구현해 Q&A 챗봇과 감정 분류 모델 제작, 평가 데이터 누수(시험 데이터 99.97%가 학습 트윗의 변형)를 찾아 원인 측정 | TensorFlow, NLP |
-| [필체 노트](https://github.com/SUNGHO0928/handwriting-note) | 적은 손글씨 데이터로 한글 필체를 배우는 생성 모델과 노트앱 | PyTorch, PWA |
 | [수업 실습 모음](https://github.com/SUNGHO0928/ml-dl-coursework) | 자연어처리 입문, 딥러닝 입문(CNN), 경제지표분석(CPI와 GDP 디플레이터) 실습 | Keras, PyTorch |
 
 <br>
